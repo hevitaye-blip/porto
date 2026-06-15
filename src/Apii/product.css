@@ -1,0 +1,183 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f5f6fa;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #222;
+}
+
+/* GRID */
+#product-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+}
+
+/* CARD */
+.product {
+  background: #fff;
+  border-radius: 12px;
+  padding: 10px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+  transition: 0.3s;
+}
+
+.product:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* IMAGE */
+.product img {
+  width: 100%;
+  height: 170px;
+  object-fit: contain;
+  padding: 10px;
+}
+
+/* TITLE */
+.product h3 {
+  font-size: 14px;
+  margin: 8px 0;
+  height: 38px;
+  overflow: hidden;
+}
+
+/* PRICE */
+.product p {
+  font-size: 16px;
+  font-weight: bold;
+  color: #e74c3c;
+  margin-bottom: 10px;
+}
+
+.product button {
+  width: 100%;
+  min-height: 48px;
+  padding: 14px 12px;
+  border: none;
+  border-radius: 12px;
+
+  /* MORE ATTRACTIVE COLORS */
+  background: linear-gradient(135deg, #ff4d4f, #ff7a45, #ffcc00, #ff6a00);
+
+  background-size: 300% 300%;
+  color: white;
+  font-weight: bold;
+  font-size: 15px;
+  cursor: pointer;
+
+  transition: 0.3s;
+  position: relative;
+  overflow: hidden;
+
+  /* SHADOW */
+  box-shadow: 0 8px 18px rgba(255, 75, 43, 0.35);
+}
+
+/* hover */
+.product button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(255, 77, 79, 0.4);
+}
+
+/* click */
+.product button:active {
+  transform: scale(0.96);
+}
+
+/* shine effect */
+.product button::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.3);
+  transform: skewX(-20deg);
+}
+
+.product button:hover::after {
+  animation: shine 0.7s ease;
+}
+
+@keyframes shine {
+  0% {
+    left: -100%;
+  }
+  100% {
+    left: 100%;
+  }
+}
+.button-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin: 30px 0;
+}
+
+.btn {
+  border: none;
+  padding: 14px 30px;
+  border-radius: 50px;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.all-btn {
+  background: linear-gradient(135deg, #667eea, #764ba2, #9b59b6);
+  box-shadow: 0 8px 20px rgba(102, 126, 234, 0.5);
+}
+
+.cheap-btn {
+  background: linear-gradient(135deg, #00c853, #64dd17, #aeea00);
+  box-shadow: 0 8px 20px rgba(0, 200, 83, 0.5);
+}
+
+.btn:hover {
+  transform: translateY(-4px);
+}
+
+.btn:active {
+  transform: scale(0.95);
+}
+
+.btn::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -120%;
+  width: 60%;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.35);
+  transform: skewX(-25deg);
+}
+
+.btn:hover::after {
+  animation: shine 0.8s ease;
+}
+
+@keyframes shine {
+  from {
+    left: -120%;
+  }
+  to {
+    left: 150%;
+  }
+}
